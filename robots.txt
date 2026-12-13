@@ -1,3 +1,3 @@
 User-agent: *
 Allow: /
-Sitemap: https://YOUR-USERNAME.github.io/studentkit/sitemap.xml
+Sitemap: https://anamikaroy703.github.io/studentkit/sitemap.xml
